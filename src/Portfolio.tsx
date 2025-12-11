@@ -470,11 +470,11 @@ export default function Portfolio() {
                     <p className="text-sm font-semibold text-slate-100">
                       {role}
                     </p>
-                    <p>
+                    {/* <p>
                       {index === 0
                         ? "May 2024 – Present · Node.js backend"
                         : "Dec 2021 – Apr 2024 · Full stack / Node.js"}
-                    </p>
+                    </p> */}
                   </div>
                   <p>Surat, India</p>
                 </div>
